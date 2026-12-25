@@ -22,26 +22,26 @@ I value **Software Craftsmanship**: clean code, domain-driven design, hexagonal 
 <table>
   <tr>
     <td colspan="3">
-      <h3><a href="https://ecotrace.app">Ecotrace</a></h3>
+      <p><b><a href="https://ecotrace.app">Ecotrace</a></b></p>
       <p>A browser extension that shows the environmental cost of a garment while you shop. It reads the product page, applies France's official Ecobalyse method and puts a letter from A to E on the page, with no click and no typing.</p>
-      <p><sub>Live on <a href="https://chromewebstore.google.com/detail/ecotrace/fendgahloeokmmnihelffdogffkkoifl">Chrome</a> and <a href="https://addons.mozilla.org/fr/firefox/addon/ecotrace/">Firefox</a> · <code>TypeScript</code> <code>Svelte</code> <code>WXT</code></sub></p>
+      <p>Live on <a href="https://chromewebstore.google.com/detail/ecotrace/fendgahloeokmmnihelffdogffkkoifl">Chrome</a> and <a href="https://addons.mozilla.org/fr/firefox/addon/ecotrace/">Firefox</a> · <code>TypeScript</code> <code>Svelte</code> <code>WXT</code></p>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h4>hx, my agent harness</h4>
+      <p><b>hx, my agent harness</b></p>
       <p>Claude Code skills that take a task to a pull request checked against a definition of done. Every run is logged, so the harness itself can be measured. More than 90 runs merged.</p>
-      <p><sub><code>JavaScript</code> <code>Shell</code></sub></p>
+      <p><code>JavaScript</code> <code>Shell</code></p>
     </td>
     <td width="33%" valign="top">
-      <h4>Popote</h4>
+      <p><b>Popote</b></p>
       <p>Seven dinners a week, the shopping list, then the basket at the drive, filled for us.</p>
-      <p><sub><code>TypeScript</code> <code>Node.js</code></sub></p>
+      <p><code>TypeScript</code> <code>Node.js</code></p>
     </td>
     <td width="33%" valign="top">
-      <h4>Turtle Trading</h4>
+      <p><b>Turtle Trading</b></p>
       <p>The original Turtle Trading rules, backtested on real market data and paper traded from a dashboard.</p>
-      <p><sub><code>Python</code> <code>TypeScript</code></sub></p>
+      <p><code>Python</code> <code>TypeScript</code></p>
     </td>
   </tr>
 </table>
