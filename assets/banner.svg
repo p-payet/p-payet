@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" role="img" aria-labelledby="t">
+  <title id="t">Pierre Payet, full-stack software engineer in Lyon, France. TypeScript, Node.js, React, agentic coding. A honeycomb with the domain in the middle and React, Node.js, PostgreSQL, AWS, Docker and Claude Code around it.</title>
+  <rect x="0.5" y="0.5" width="879" height="259" rx="10" fill="#0b1220" stroke="#334155"/>
+  <text x="48" y="84" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="2">FULL-STACK SOFTWARE ENGINEER · LYON, FRANCE</text>
+  <text x="46" y="136" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="46" font-weight="700">Pierre Payet</text>
+  <text x="48" y="172" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18">TypeScript · Node.js · React · Agentic coding</text>
+  <text x="48" y="208" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13">The domain in the middle. Everything else plugs in.</text>
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" text-anchor="middle" fill="#94a3b8">
+    <g transform="translate(668.7 55)"><polygon points="0,-46 39.8,-23 39.8,23 0,46 -39.8,23 -39.8,-23" fill="none" stroke="#334155" stroke-width="1.5"/><text y="4">React</text></g>
+    <g transform="translate(755.3 55)"><polygon points="0,-46 39.8,-23 39.8,23 0,46 -39.8,23 -39.8,-23" fill="none" stroke="#334155" stroke-width="1.5"/><text y="4">Node.js</text></g>
+    <g transform="translate(625.4 130)"><polygon points="0,-46 39.8,-23 39.8,23 0,46 -39.8,23 -39.8,-23" fill="none" stroke="#334155" stroke-width="1.5"/><text y="4">PostgreSQL</text></g>
+    <g transform="translate(798.6 130)"><polygon points="0,-46 39.8,-23 39.8,23 0,46 -39.8,23 -39.8,-23" fill="none" stroke="#334155" stroke-width="1.5"/><text y="4">AWS</text></g>
+    <g transform="translate(668.7 205)"><polygon points="0,-46 39.8,-23 39.8,23 0,46 -39.8,23 -39.8,-23" fill="none" stroke="#334155" stroke-width="1.5"/><text y="4">Docker</text></g>
+    <g transform="translate(755.3 205)"><polygon points="0,-46 39.8,-23 39.8,23 0,46 -39.8,23 -39.8,-23" fill="none" stroke="#334155" stroke-width="1.5"/><text y="4">Claude Code</text></g>
+    <g transform="translate(712 130)"><polygon points="0,-46 39.8,-23 39.8,23 0,46 -39.8,23 -39.8,-23" fill="#38bdf8"/><text y="4" fill="#0b1220" font-size="12" font-weight="700">domain</text></g>
+  </g>
+</svg>
